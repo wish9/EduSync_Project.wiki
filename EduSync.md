@@ -1,3 +1,16 @@
+## ERD
+![image](https://github.com/wish9/EduSync_Project/assets/120456261/cf6fef12-33a2-48e3-80ff-7ff2291bdf6a)
+
+## 테이블 명세서
+![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/75a9323c-75df-49a6-9e04-102551ac6bcd/Untitled.png)
+![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/2fccd5b6-2158-45b6-b3c3-961095dfc756/Untitled.png)
+![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/0d5b384d-88a4-4398-b499-9741b5164c0f/Untitled.png)
+![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/4abc3470-4da9-40e0-afca-1033eb9b2f15/Untitled.png)
+![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/c07e8996-060b-4b2e-8898-284ece46522e/Untitled.png)
+![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/6d7f93cd-e8dd-482b-89f5-3f4327245c43/Untitled.png)
+![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/1abbb2ee-046e-4062-b21b-60adbadd092a/Untitled.png)
+
+
 ## 서비스 메뉴얼
 [EduSync_Manual.pdf](https://github.com/wish9/EduSync_Project/files/11588842/EduSync_Manual.pdf)
 
@@ -11,4 +24,3 @@
 ![EduSync_Manual8](https://github.com/wish9/EduSync_Project/assets/120456261/178fb3a0-ce45-4973-9dde-a97f3722bd47)
 ![EduSync_Manual9](https://github.com/wish9/EduSync_Project/assets/120456261/be5b6e61-b9ed-42e2-ab6f-526dd2f5ffce)
 ![EduSync_Manual10](https://github.com/wish9/EduSync_Project/assets/120456261/4060552a-efcc-45e0-9e23-2f1d414fcd71)
-
