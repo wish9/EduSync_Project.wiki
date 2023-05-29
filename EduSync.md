@@ -2,13 +2,14 @@
 ![image](https://github.com/wish9/EduSync_Project/assets/120456261/cf6fef12-33a2-48e3-80ff-7ff2291bdf6a)
 
 ## 테이블 명세서
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/75a9323c-75df-49a6-9e04-102551ac6bcd/Untitled.png)
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/2fccd5b6-2158-45b6-b3c3-961095dfc756/Untitled.png)
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/0d5b384d-88a4-4398-b499-9741b5164c0f/Untitled.png)
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/4abc3470-4da9-40e0-afca-1033eb9b2f15/Untitled.png)
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/c07e8996-060b-4b2e-8898-284ece46522e/Untitled.png)
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/6d7f93cd-e8dd-482b-89f5-3f4327245c43/Untitled.png)
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/1abbb2ee-046e-4062-b21b-60adbadd092a/Untitled.png)
+![image](https://github.com/wish9/EduSync_Project/assets/120456261/18a45a4d-7b8b-42d3-bc52-5e4f374dd8c3)
+![image](https://github.com/wish9/EduSync_Project/assets/120456261/6474ae5d-9875-4a9b-8136-a00867744d3d)
+![image](https://github.com/wish9/EduSync_Project/assets/120456261/876b4957-3a0c-4854-bc63-b27ae2047fe8)
+![image](https://github.com/wish9/EduSync_Project/assets/120456261/c2627d4c-a7fa-4ffd-ba1c-7c3377abebd7)
+![image](https://github.com/wish9/EduSync_Project/assets/120456261/b97d6f49-db49-4ccd-9403-f16edd332e61)
+![image](https://github.com/wish9/EduSync_Project/assets/120456261/2d856fe1-e36b-43ce-ac2f-d11de15d0881)
+![image](https://github.com/wish9/EduSync_Project/assets/120456261/147f4506-8e26-4f20-85cd-4b61223c6e59)
+
 
 
 ## 서비스 메뉴얼
