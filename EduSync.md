@@ -1,3 +1,8 @@
+## 기술발표 영상
+https://www.youtube.com/watch?v=Lp3dVE4-Wp0
+
+***
+
 ## ERD
 ![image](https://github.com/wish9/EduSync_Project/assets/120456261/cf6fef12-33a2-48e3-80ff-7ff2291bdf6a)
 
